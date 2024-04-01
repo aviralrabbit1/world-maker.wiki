@@ -1,5 +1,6 @@
-## Initial Setup
+# Initial Setup
 
+## Start project
 ```sh
 bunx create-next-app@latest world-maker
 ```
@@ -7,8 +8,11 @@ bunx create-next-app@latest world-maker
 ![Initial Setup](https://github.com/aviralrabbit1/world-maker/assets/54033735/957c0068-b131-4691-95a6-60321932a372)
 
 ## The `.env` file used in the project
+
+### The Api keys are taken from-
+- [uploadthing](https://uploadthing.com/) : To upload and store files for hosting
 <details>
-  <summary>Expand</summary>
+  <summary>Expand file</summary>
 
 ```
 NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
@@ -52,4 +56,10 @@ LOCAL_DATABASE_URL=
 NEXT_PUBLIC_BUILDER_API_KEY=
 ```
 </details>
+
+## Install Shadcn/ui
+```sh
+bunx --bun shadcn-ui@latest init
+```
+![image](https://github.com/aviralrabbit1/world-maker/assets/54033735/99e7f110-ae6d-42b4-af12-285a370cbd6d)
 
