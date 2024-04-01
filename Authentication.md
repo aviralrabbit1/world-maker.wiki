@@ -2,3 +2,9 @@
 ```sh
 bun add @clerk/themes
 ```
+In `.env`, 
+```
+NEXT_PUBLIC_URL=http://localhost:3000/
+NEXT_PUBLIC_DOMAIN=localhost:3000
+NEXT_PUBLIC_SCHEME=http://
+```
