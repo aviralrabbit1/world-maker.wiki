@@ -9,7 +9,7 @@ NEXT_PUBLIC_DOMAIN=localhost:3000
 NEXT_PUBLIC_SCHEME=http://
 ```
 
-## In `src/app/layout.tsx`,
+## Modify `src/app/layout.tsx`,
 
 <table>
 <tr>
@@ -53,6 +53,72 @@ export default function RootLayout({
     </ClerkProvider>
   );
 }
+```
+
+
+</td>
+</tr>
+</table>
+
+## Create `src/middleware.ts`
+```ts
+import { authMiddleware } from "@clerk/nextjs";
+
+export default authMiddleware({
+  // Allow signed out users to access the specified routes:
+  publicRoutes: ['/site', '/api/uploadthing'],
+});
+ 
+export const config = {
+  matcher: [
+    // Exclude files with a "." followed by an extension, which are typically static files.
+    // Exclude files in the _next directory, which are Next.js internals.
+    "/((?!.+\\.[\\w]+$|_next).*)",
+    // Re-include any files in the api or trpc folders that might have an extension
+    "/(api|trpc)(.*)"
+  ]
+};
+
+```
+
+## Create sign-in and sign-up pages
+
+<table>
+<tr>
+<td> src/app/(main)/agency/(auth)/sign-in/[ [...sign-in]]/page.tsx </td> <td> src/app/(main)/agency/(auth)/sign-up/[ [...sign-up]]/page.tsx </td>
+</tr>
+<tr>
+<td> 
+
+
+```js
+import { SignIn } from '@clerk/nextjs'
+import React from 'react'
+
+const page = () => {
+  return (
+    <SignIn />
+  )
+}
+
+export default page
+```
+
+</td>
+<td>
+
+
+```js
+import { SignUp } from '@clerk/nextjs'
+import React from 'react'
+
+const page = () => {
+  return (
+    <SignUp />
+  )
+}
+
+export default page
 ```
 
 
