@@ -1,1 +1,65 @@
-Welcome to the world-maker wiki!
+# Initial Setup
+
+## Start project
+```sh
+bunx create-next-app@latest world-maker
+```
+
+![Initial Setup](https://github.com/aviralrabbit1/world-maker/assets/54033735/957c0068-b131-4691-95a6-60321932a372)
+
+## The `.env` file used in the project
+
+### The Api keys are taken from-
+- [uploadthing](https://uploadthing.com/) : To upload and store files for hosting
+<details>
+  <summary>Expand file</summary>
+
+```
+NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
+CLERK_SECRET_KEY=
+NEXT_PUBLIC_CLERK_SIGN_IN_URL=
+NEXT_PUBLIC_CLERK_SIGN_UP_URL=
+NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=
+NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=
+DB_USERNAME=
+DB_PASSWORD=
+
+NEXT_PUBLIC_URL=
+NEXT_PUBLIC_DOMAIN=
+NEXT_PUBLIC_SCHEME=
+
+UPLOADTHING_SECRET=
+UPLOADTHING_APP_ID=
+
+NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY=
+STRIPE_SECRET_KEY=
+STRIPE_WEBHOOK_SECRET=
+NEXT_PUBLIC_STRIPE_CLIENT_ID=
+NEXT_PUBLIC_PLATFORM_SUBSCRIPTION_PERCENT=1
+NEXT_PUBLIC_PLATFORM_ONETIME_FEE=2
+NEXT_PUBLIC_PLATFORM_AGENY_PERCENT=1
+NEXT_PLURA_PRODUCT_ID=
+DATABPASE_PASSWORD=
+
+
+# This was inserted by `prisma init`:
+# Environment variables declared in this file are automatically made available to Prisma.
+# See the documentation for more detail: https://pris.ly/d/prisma-schema#accessing-environment-variables-from-the-schema
+
+# Prisma supports the native connection string format for PostgreSQL, MySQL, SQLite, SQL Server, MongoDB and CockroachDB.
+# See the documentation for all the connection string options: https://pris.ly/d/connection-strings
+
+DATABASE_URL=
+PROD_DATABASE_URL=
+LOCAL_DATABASE_URL=
+# https://www.builder.io/c/docs/using-your-api-key
+NEXT_PUBLIC_BUILDER_API_KEY=
+```
+</details>
+
+## Install Shadcn/ui
+```sh
+bunx --bun shadcn-ui@latest init
+```
+![image](https://github.com/aviralrabbit1/world-maker/assets/54033735/99e7f110-ae6d-42b4-af12-285a370cbd6d)
+
