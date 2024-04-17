@@ -125,3 +125,15 @@ export default page
 </td>
 </tr>
 </table>
+
+### Center the authentication component in `src/app/(main)/agency/(auth)/layout.tsx`
+
+```js
+import React from 'react'
+const AuthLayout = ({ children }: { children: React.ReactNode}) => {
+  return (
+    <div className='h-screen flex items-center justify-center'>{children} </div>
+  )
+}
+export default AuthLayout
+```
