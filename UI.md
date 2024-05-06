@@ -1,5 +1,12 @@
 ### Homepage
 - Top squared background is taken from [ibeclick](https://bg.ibelick.com/)
+#### Install UI components -
+  - ```sh
+    bunx --bun shadcn-ui@latest add button
+    ```
+  - ```sh
+    bunx --bun shadcn-ui@latest add dropdown-menu
+    ```
 
 ## Dark Mode Theme (refer [Shadcn/ui Dark Mode](https://ui.shadcn.com/docs/dark-mode/next)) 
 - Install
