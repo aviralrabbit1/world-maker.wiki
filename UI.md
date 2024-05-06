@@ -7,7 +7,7 @@
 bun add next-themes
 ```
 
-- Create `src/providers/theme-provider.tsx`
+- Create a theme provider `src/providers/theme-provider.tsx`
 ```js
 "use client"
 
@@ -19,7 +19,7 @@ export function ThemeProvider({ children, ...props }: ThemeProviderProps) {
   return <NextThemesProvider {...props}>{children}</NextThemesProvider>
 }
 ```
-- Now, edit `src/app/layout.tsx` as -
+- Now, edit `src/app/layout.tsx` to add the **ThemeProvider** to your root layout. as -
 <table>
 <tr>
 <td> Before</td> <td> After</td>
