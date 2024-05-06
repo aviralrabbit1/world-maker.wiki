@@ -16,3 +16,59 @@ export function ThemeProvider({ children, ...props }: ThemeProviderProps) {
 }
 ```
 - Now, edit `src/app/layout.tsx` as -
+<table>
+<tr>
+<td> Before</td> <td> After</td>
+</tr>
+<tr>
+<td> 
+
+
+```js
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <ClerkProvider appearance={{ baseTheme: dark }} >
+      <html lang="en">
+        <body className={inter.className}>{children}</body>
+      </html>
+    </ClerkProvider>
+  );
+}
+```
+
+</td>
+<td>
+
+
+```js
+import { ThemeProvider } from "@/providers/theme-provider";
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <ClerkProvider appearance={{ baseTheme: dark }} >
+      <html lang="en" suppressHydrationWarning>
+      <ThemeProvider
+            attribute="class"
+            defaultTheme="system"
+            enableSystem
+            disableTransitionOnChange
+          >
+          <body className={inter.className}>{children}</body>
+        </ThemeProvider>
+      </html>
+    </ClerkProvider>
+  );
+}
+```
+
+
+</td>
+</tr>
+</table>
